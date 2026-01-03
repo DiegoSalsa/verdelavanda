@@ -1,0 +1,32 @@
+# Verde Lavanda - Project Tasks
+
+- [x] Project Initialization
+    - [x] Create React+Vite project
+    - [x] Install Tailwind CSS, Lucide React, and other dependencies
+    - [x] Configure Tailwind theme (colors, fonts)
+- [x] Implementation Planning
+    - [x] Create implementation plan
+- [x] Design Revamp (Organic & Dynamic)
+    - [x] Implement "Blob" animations
+    - [x] Redesign Hero with Split Layout & Floating Elements
+    - [x] Implement Staggered Value Proposition
+    - [x] Create Pop-out Product Cards
+- [x] Visual Bug Fixes
+    - [x] Fix Hero Image Loading (Replaced URL)
+    - [x] Fix Product Card content overlap (Adjusted padding/margins)
+    - [x] Fix Navbar visibility (Made text visible on load)
+    - [x] Fix Catalog Images (Replaced broken/incorrect URLs)
+- [x] New Features
+    - [x] Add Corporate Events / Catering Section
+- [x] Core Components & Layout
+    - [x] Implement Hero Section
+    - [x] Implement Value Proposition Section
+    - [x] Implement Menu/Catalog Section using Grid
+    - [x] Implement Product Cards
+- [x] Cart Functionality
+    - [x] Create Cart Context/State
+    - [x] Implement Floating Cart / Order Summary
+    - [x] Implement WhatsApp Link Generator Logic
+- [x] Verification
+    - [x] Verify build
+    - [x] Review new design
