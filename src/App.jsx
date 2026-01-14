@@ -22,7 +22,7 @@ function App() {
           <div className="max-w-7xl mx-auto px-4">
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
               <div className="col-span-1 lg:col-span-2">
-                <h2 className="text-4xl font-serif mb-6 text-lavender">Verde Lavanda</h2>
+                <h2 className="text-4xl font-serif mb-6 text-lavender">Demo Banquetería</h2>
                 <p className="text-gray-400 max-w-sm leading-relaxed">
                   Creando momentos inolvidables a través de sabores únicos y presentaciones excepcionales en Concepción.
                 </p>
@@ -33,7 +33,7 @@ function App() {
                 <ul className="space-y-4 text-gray-400">
                   <li className="flex items-center gap-3 hover:text-white transition-colors cursor-pointer">
                     <Mail className="w-5 h-5" />
-                    hola@verdelavanda.cl
+                    hola@demobanqueteria.cl
                   </li>
                   <li className="flex items-center gap-3 hover:text-white transition-colors cursor-pointer">
                     <Phone className="w-5 h-5" />
@@ -53,7 +53,7 @@ function App() {
             </div>
 
             <div className="border-t border-white/10 pt-8 text-center text-gray-500 text-sm">
-              <p>© {new Date().getFullYear()} Verde Lavanda. Todos los derechos reservados.</p>
+              <p>© {new Date().getFullYear()} Demo Banquetería. Todos los derechos reservados.</p>
             </div>
           </div>
         </footer>

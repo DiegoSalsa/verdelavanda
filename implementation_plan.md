@@ -1,31 +1,38 @@
-# Implementation Plan - Design Revamp V2
+# Rebranding to Demo Banquetería
 
-## Goal
-Remove the "PDF/Static" feel by introducing organic shapes, overlapping elements, and breaking the grid.
+The goal is to remove all references to "Verde Lavanda" and transform the application into a generic catering demo named "Demo Banquetería".
 
-## Changes
+## Proposed Changes
 
-### Styling
-#### [MODIFY] [src/index.css](file:///c:/Users/diego/Desktop/verdelavanda/src/index.css)
-- Add distinct "blob" gradient backgrounds.
-- Add floating animations.
+### Configuration
+#### [MODIFY] [package.json](file:///c:/Users/diego/Desktop/verdelavanda/package.json)
+- Update `name` to `demo-banqueteria`.
+
+### Public Assets
+#### [MODIFY] [index.html](file:///c:/Users/diego/Desktop/verdelavanda/index.html)
+- Update `<title>` to `Demo Banquetería`.
 
 ### Components
-#### [MODIFY] [src/components/Hero.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/Hero.jsx)
-- **Change**: Move away from valid centered text. Use a split layout with a large, overlapping image or organic shape.
-- **Action**: Add a "floating" main product image that breaks the container.
 
-#### [MODIFY] [src/components/ValueProposition.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/ValueProposition.jsx)
-- **Change**: Remove the standard 3-column grid in a box.
-- **Action**: Use a staggered layout (card 1 up, card 2 down) or a horizontal scroll / unique placement.
+#### [MODIFY] [Navbar.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/Navbar.jsx)
+- Change logo text from "Verde Lavanda" to "Demo Banquetería".
 
-#### [MODIFY] [src/components/MenuCatalog.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/MenuCatalog.jsx)
-- **Change**: Add a background texture (grain or subtle pattern).
-- **Action**: Make the category filter more "pill-like" and floating.
+#### [MODIFY] [App.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/App.jsx)
+- Update Footer brand name to "Demo Banquetería".
+- Update Footer contact email to `hola@demobanqueteria.cl`.
+- Update Footer copyright text.
 
-#### [MODIFY] [src/components/ProductCard.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/ProductCard.jsx)
-- **Change**: Make images "pop out" of the card (negative margin).
-- **Action**: Increase border radius to `rounded-3xl`.
+#### [MODIFY] [Cart.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/Cart.jsx)
+- Update WhatsApp message template to start with `Hola Demo Banquetería...`.
 
-### New Assets
-- Use CSS radial gradients to create "light leaks" or "spotlights" behind text.
+#### [MODIFY] [Hero.jsx](file:///c:/Users/diego/Desktop/verdelavanda/src/components/Hero.jsx)
+- Update "Catering Premium en Concepción" to "Catering Premium para Eventos".
+
+## Verification Plan
+
+### Manual Verification
+- Run `npm run dev` and check:
+    - Browser tab title.
+    - Navbar logo.
+    - Footer text and email.
+    - "Solicitar" workflow (WhatsApp link message content).

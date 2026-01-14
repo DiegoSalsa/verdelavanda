@@ -23,7 +23,7 @@ export default function Hero() {
                 <div className="text-left animate-fade-in-up">
                     <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/50 backdrop-blur-sm border border-sage/20 text-sage font-medium text-sm mb-6 animate-float">
                         <Sparkles className="w-4 h-4" />
-                        <span>Catering Premium en Concepción</span>
+                        <span>Catering Premium para Eventos</span>
                     </div>
 
                     <h1 className="text-6xl md:text-7xl lg:text-8xl font-serif text-charcoal mb-6 leading-[1.1]">

@@ -30,3 +30,11 @@
 - [x] Verification
     - [x] Verify build
     - [x] Review new design
+- [x] Deployment / Handoff
+    - [x] Push to GitHub (https://github.com/DiegoSalsa/verdelavanda)
+
+- [x] Rebranding to Demo Banquetería
+    - [x] Update Project Metadata (package.json, index.html)
+    - [x] Update Branding in Components (Navbar, App/Footer)
+    - [x] Update Contextual Text (Hero, Cart WhatsApp message) 
+    - [x] Verify Rebranding

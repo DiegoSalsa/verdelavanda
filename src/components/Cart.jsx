@@ -30,7 +30,7 @@ export default function Cart() {
         const total = new Intl.NumberFormat('es-CL', { style: 'currency', currency: 'CLP' }).format(cartTotal);
 
         // 3. Construct Message
-        const message = `Hola Verde Lavanda, quiero hacer un pedido:%0A%0A${itemsList}%0A%0ATotal: ${total}%0A%0ANombre: ${formData.name}%0ADirección: ${formData.address}%0AFecha: ${formData.date}`;
+        const message = `Hola Demo Banquetería, quiero hacer un pedido:%0A%0A${itemsList}%0A%0ATotal: ${total}%0A%0ANombre: ${formData.name}%0ADirección: ${formData.address}%0AFecha: ${formData.date}`;
 
         // 4. Open WhatsApp
         // Replace 569XXXXXXXX with real number
